@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+:root { --ink: #172033; --mint: #d8f5e7; --surface: #f7f8fc; }
+* { box-sizing: border-box; }
+body { background: var(--surface); color: var(--ink); font-family: Arial, Helvetica, sans-serif; }
+button, input { font: inherit; }
+button { cursor: pointer; }
