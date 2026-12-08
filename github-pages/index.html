@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="RepoMentor turns GitHub repositories into guided learning paths." />
+    <title>RepoMentor — Learn any codebase</title>
+    <style>
+      :root { color-scheme: light; --ink:#172033; --muted:#5d687b; --mint:#d8f5e7; --line:#dbe1ea; --surface:#f7f8fc; }
+      * { box-sizing:border-box; } body { margin:0; background:var(--surface); color:var(--ink); font:16px/1.55 Arial,Helvetica,sans-serif; }
+      nav,main { max-width:1100px; margin:auto; padding-left:24px; padding-right:24px; } nav { height:72px; display:flex; align-items:center; justify-content:space-between; }
+      .brand { font-size:22px; font-weight:800; letter-spacing:-.7px; } .tag { color:#087443; font-size:13px; font-weight:800; letter-spacing:.08em; }
+      .hero { padding:86px 24px 64px; max-width:1100px; margin:auto; } h1 { max-width:800px; margin:12px 0 22px; font-size:clamp(42px,7vw,76px); line-height:1.02; letter-spacing:-.06em; }
+      .lead { max-width:680px; font-size:20px; color:var(--muted); } .buttons { display:flex; flex-wrap:wrap; gap:12px; margin-top:30px; }
+      a.button { display:inline-block; border-radius:9px; padding:13px 19px; text-decoration:none; font-weight:700; } .primary { background:var(--ink); color:white; } .secondary { border:1px solid #b9c3d0; color:var(--ink); background:white; }
+      .grid { max-width:1100px; margin:0 auto; padding:0 24px 88px; display:grid; grid-template-columns:repeat(3,1fr); gap:16px; } .card { min-height:176px; padding:24px; border:1px solid var(--line); border-radius:14px; background:white; box-shadow:0 2px 7px #1720330a; }
+      .number { display:inline-grid; place-items:center; width:28px; height:28px; border-radius:50%; background:var(--mint); font-weight:800; font-size:14px; } h2 { margin:15px 0 7px; font-size:19px; } .card p { margin:0; color:var(--muted); }
+      .notice { max-width:1052px; margin:0 auto 64px; padding:18px 22px; border-radius:12px; background:#fff5dc; color:#624d13; }
+      footer { border-top:1px solid var(--line); padding:24px; text-align:center; color:var(--muted); font-size:14px; }
+      @media (max-width:700px) { .grid { grid-template-columns:1fr; } .hero { padding-top:55px; } }
+    </style>
+  </head>
+  <body>
+    <nav><span class="brand">RepoMentor</span><a href="https://github.com/andrewwe98/RepoMentor-" class="secondary button">View source</a></nav>
+    <main>
+      <section class="hero">
+        <p class="tag">CODEBASE LEARNING, REIMAGINED</p>
+        <h1>Understand any repository, one clear lesson at a time.</h1>
+        <p class="lead">RepoMentor turns a GitHub repository into an approachable course with architecture explanations, small file-level lessons, quizzes, and a source-grounded AI tutor.</p>
+        <div class="buttons"><a class="primary button" href="https://github.com/andrewwe98/RepoMentor-">Explore the project</a><a class="secondary button" href="https://github.com/andrewwe98/RepoMentor-#run-locally">Run locally</a></div>
+      </section>
+      <section class="grid" aria-label="How RepoMentor works">
+        <article class="card"><span class="number">1</span><h2>Import</h2><p>Connect a public GitHub repository and pin it to a reproducible commit.</p></article>
+        <article class="card"><span class="number">2</span><h2>Learn</h2><p>Follow a learning path from the project architecture down to individual files.</p></article>
+        <article class="card"><span class="number">3</span><h2>Practice</h2><p>Reinforce understanding with quizzes, progress tracking, and an AI tutor.</p></article>
+      </section>
+      <aside class="notice"><strong>Static preview:</strong> GitHub Pages hosts this product preview. The complete application needs its FastAPI, worker, database, and AI services to be deployed separately.</aside>
+    </main>
+    <footer>Built with Next.js, FastAPI, LangGraph, PostgreSQL/pgvector, Redis, Celery, and Docker.</footer>
+  </body>
+</html>
